@@ -1,0 +1,8 @@
+{
+  "rewrites": [
+    {
+      "source": "/api/:fn/",
+      "destination": "/api/:fn"
+    }
+  ]
+}

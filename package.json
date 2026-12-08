@@ -1,0 +1,15 @@
+{
+  "name": "holland-test",
+  "version": "1.0.0",
+  "private": true,
+  "type": "module",
+  "description": "Тест Холланда (RIASEC, 60 занятий) с результатом на экране и серией из трёх писем через Resend",
+  "scripts": {
+    "dev": "vercel dev",
+    "emails": "node scripts/preview-emails.js",
+    "check": "node scripts/check.js"
+  },
+  "engines": {
+    "node": ">=18"
+  }
+}
